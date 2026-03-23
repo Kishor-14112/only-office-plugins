@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<script src="https://onlyoffice.github.io/sdkjs-plugins/v1/plugins.js"></script>
+
+<style>
+
+body{
+  font-family: Arial;
+  padding:10px;
+}
+
+#search{
+  width:92%;
+  padding:8px;
+  margin-bottom:10px;
+  border: 1px solid #DDDDDD;
+border-radius: 36px;
+}
+.title{
+font-size:12px;
+margin: 14px auto;
+}
+.variable{
+  padding:10px 15px;
+  margin-bottom:6px;
+  cursor:pointer;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 12px;
+}
+
+.variable:hover{
+  background:#efeded;
+}
+
+</style>
+</head>
+
+<body>
+
+<p class="title">Click a variable from the list to insert it into the document at </p>
+
+<input id="search" placeholder="Search variable..." />
+
+<div id="variables"></div>
+
+<script src="code.js"></script>
+
+</body>
+</html>
